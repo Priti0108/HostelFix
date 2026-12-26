@@ -242,23 +242,23 @@ The frontend production build was also verified successfully.
 
 ### Student Dashboard
 
-![Student Dashboard](screenshots/student-dashboard.png)
+![Student Dashboard](screenshots/student dashboard.png)
 
 ### Student Complaints
 
-![Student Complaints](screenshots/student-complaints.png)
+![Student Complaints](screenshots/student complaint dashboard.png)
 
 ### Caretaker Dashboard
 
-![Caretaker Dashboard](screenshots/caretaker-dashboard.png)
+![Caretaker Dashboard](screenshots/caretaker dashboard.png)
 
 ### Worker Dashboard
 
-![Worker Dashboard](screenshots/worker-dashboard.png)
+![Worker Dashboard](screenshots/worker dashboard.png)
 
 ### Admin Dashboard
 
-![Admin Dashboard](screenshots/admin-dashboard.png)
+![Admin Dashboard](screenshots/admin dashboard.png)
 
 ## AI-Assisted Development Experience – CodeZero
 
